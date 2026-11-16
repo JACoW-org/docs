@@ -72,9 +72,12 @@ The instructions above cover a generic JACoW conference. However, any specific e
 
 ## Creating JACoW Indico profiles for new authors
 
+!!! warning "Manually adding co-author profiles in Indico can be disabled at the discretion of the conference"
+    If a person is not found by searching in Indico, it is normally possible to manually add a temporary profile for this missing person. In case this profile is not complete and/or incorrect, the list of authors or the list of institutes in the proceedings can be not correct. Please note that at the discretion of the conference, **this option to add an author manually may be disabled**. In this case, and only if a co-author cannot be found, **the submitter must contact that person and ask them to create their own JACoW Indico account and profile**. Once the profile has been created, the submitter can search for and add the co-author to the abstract.
+
 Whenever you need to add a person (usually, co-author) to an abstract it is necessary to follow these easy steps:
 
-1. search for the person on the *JACoW Indico* by providing *Family name* and/or *Given (First) name* and/or *Email address* and/or *Affiliation*. Please double check for any misspelings. Proceed only if you are sure that the person is not listed on the *JACoW Indico*. [](img/author_search.png)
+1. search carefully for the person on the *JACoW Indico* by providing *Family name* and/or *Given (First) name* and/or *Email address* and/or *Affiliation*. Please double check for any misspellings. Proceed only if you are sure that the person is not listed on the *JACoW Indico*. [](img/author_search.png)
 
 2. after exhausting your search terms, if the person is not listed, click on the "**add them manually**" link on the message at the bottom of the search results:
    ![](img/author_search_no_results.png)
