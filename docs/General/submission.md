@@ -72,9 +72,6 @@ The instructions above cover a generic JACoW conference. However, any specific e
 
 ## Creating JACoW Indico profiles for new authors
 
-!!! warning "Manually adding co-author profiles in Indico can be disabled at the discretion of the conference"
-    If a person is not found by searching in Indico, it is normally possible to manually add a temporary profile for this missing person. In case this profile is not complete and/or incorrect, the list of authors or the list of institutes in the proceedings can be not correct. Please note that at the discretion of the conference, **this option to add an author manually may be disabled**. In this case, and only if a co-author cannot be found, **the submitter must contact that person and ask them to create their own JACoW Indico account and profile**. Once the profile has been created, the submitter can search for and add the co-author to the abstract.
-
 Whenever you need to add a person (usually, co-author) to an abstract it is necessary to follow these easy steps:
 
 1. search carefully for the person on the *JACoW Indico* by providing *Family name* and/or *Given (First) name* and/or *Email address* and/or *Affiliation*. Please double check for any misspellings. Proceed only if you are sure that the person is not listed on the *JACoW Indico*. [](img/author_search.png)
@@ -88,3 +85,7 @@ Whenever you need to add a person (usually, co-author) to an abstract it is nece
 4. When all the information is ready press the "**Save**" button. You should see the new person listed in the authors list: ![](img/author_list_new_person.png)
 
 5. Now you can continue the [search for authors in Indico](#create-a-new-abstract) instructions above, taking particular care to set their affiliation(s) correctly as well as their roles (author/co-author, speaker or not).
+
+!!! warning "Manually creating new profiles for co-authors can be disabled at the discretion of the conference"
+    At the discretion of the conference **manual creation of a co-author profile may be disabled**. **In that case**, the submitter cannot create a profile on the co-author’s behalf. **The co-author must create and complete their own JACoW Indico account and profile** at [https://indico.jacow.org/register/](https://indico.jacow.org/register/). Once this has been done, the submitter can search for and add the co-author to the abstract.
+    
