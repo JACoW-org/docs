@@ -1,0 +1,56 @@
+
+[project]
+site_url = "https://docs.jacow.org"
+site_name = "JACoW - Documentation"
+site_author = "Ivan Andrian"
+repo_name = "jacow-org/docs"
+repo_url = "https://github.com/jacow-org/docs"
+extra_css = [
+  "stylesheets/open_in_new_tab.css",
+]
+extra_javascript = [
+  "javascripts/open_in_new_tab.js",
+]
+
+nav = [
+  { "Introduction" = "index.md" },
+  { "Glossary" = "glossary.md" },
+  { "Manual for end users" = [
+    { "How to login to Indico" = "General/login.md" },
+    { "Common Indico account issues" = "General/account_issues.md" },
+    { "How to submit an abstract" = "General/submission.md" },
+    { "How to edit your abstracts" = "General/editing.md" },
+    { "How to edit your contributions" = "General/contributions.md" },
+  ] },
+  { "Credits" = "credits.md" },
+  { "FAQ" = "FAQ.md" },
+]
+
+[project.theme]
+variant = "classic"
+#name = "material"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+primary = "blue"
+toggle.icon = "material/brightness-7"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+primary = "blue"
+toggle.icon = "material/brightness-4"
+toggle.name = "Switch to light mode"
+
+[project.markdown_extensions]
+admonition = {}
+attr_list = {}
+
+[project.plugins.search]
+
+[project.plugins.privacy]
+
+[project.plugins.git-revision-date-localized]
+type = "datetime"
